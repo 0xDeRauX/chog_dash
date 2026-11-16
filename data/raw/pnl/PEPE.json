@@ -1,8 +1,8 @@
 {
  "symbol": "PEPE",
  "source": "ledger",
- "indexedToBlock": 26421116,
- "indexedToDate": "2026-11-14",
+ "indexedToBlock": 26428920,
+ "indexedToDate": "2026-11-15",
  "series": [
   {
    "date": "2023-04-14",
@@ -30136,26 +30136,49 @@
   },
   {
    "date": "2026-11-14",
-   "holders": 445889,
+   "holders": 445888,
    "airdrop": 47378,
-   "buyers": 398511,
-   "inProfit": 117044,
+   "buyers": 398510,
+   "inProfit": 117043,
    "pctInProfit": 29.37,
    "x10": 5738,
    "x2_10": 44750,
-   "x1_2": 66556,
+   "x1_2": 66555,
    "l0_50": 117488,
    "l50": 163979,
-   "holdersOnchain": 572317,
+   "holdersOnchain": 572316,
    "tiers": {
     "lt50": 439034,
     "t50_500": 92769,
-    "t500_5k": 33468,
+    "t500_5k": 33467,
     "t5k_50k": 6004,
     "gt50k": 1042
    },
-   "realizedUsd": -1547459,
+   "realizedUsd": -1547262,
    "realizedBigUsd": -1480837
+  },
+  {
+   "date": "2026-11-15",
+   "holders": 445983,
+   "airdrop": 47340,
+   "buyers": 398643,
+   "inProfit": 103854,
+   "pctInProfit": 26.05,
+   "x10": 5520,
+   "x2_10": 43913,
+   "x1_2": 54421,
+   "l0_50": 112702,
+   "l50": 182087,
+   "holdersOnchain": 572797,
+   "tiers": {
+    "lt50": 443188,
+    "t50_500": 91018,
+    "t500_5k": 31968,
+    "t5k_50k": 5641,
+    "gt50k": 982
+   },
+   "realizedUsd": -1850820,
+   "realizedBigUsd": -1755647
   }
  ]
 }
