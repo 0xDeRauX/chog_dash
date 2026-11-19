@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-19",
+  "results": [
+    {
+      "symbol": "CHOG",
+      "buyTx": 97,
+      "sellTx": 107,
+      "volUsd": 3028.489535986462,
+      "buyUsd": 1834.6698013858897,
+      "sellUsd": 1098.1967640803352
+    },
+    {
+      "symbol": "PEPE",
+      "buyTx": 1028,
+      "sellTx": 999,
+      "volUsd": 1966401.197596803
+    },
+    {
+      "symbol": "WIF",
+      "buyTx": 4301,
+      "sellTx": 4303,
+      "volUsd": 211142.67440040017
+    },
+    {
+      "symbol": "BONK",
+      "buyTx": 7732,
+      "sellTx": 8822,
+      "volUsd": 319341.191650234
+    },
+    {
+      "symbol": "BRETT",
+      "buyTx": 669,
+      "sellTx": 975,
+      "volUsd": 83211.66460185141
+    },
+    {
+      "symbol": "PENGU",
+      "buyTx": 6318,
+      "sellTx": 6866,
+      "volUsd": 818488.2026958987
+    },
+    {
+      "symbol": "FARTCOIN",
+      "buyTx": 5873,
+      "sellTx": 6148,
+      "volUsd": 590988.2113147043
+    },
+    {
+      "symbol": "ANSEM",
+      "buyTx": 4392,
+      "sellTx": 4398,
+      "volUsd": 854915.8094996125
+    },
+    {
+      "symbol": "CASHCAT",
+      "buyTx": 7592,
+      "sellTx": 7570,
+      "volUsd": 1608604.627541341
+    },
+    {
+      "symbol": "ETH",
+      "buyTx": 25768,
+      "sellTx": 23772,
+      "volUsd": 241487928.40260077
+    },
+    {
+      "symbol": "SOL",
+      "buyTx": 1102909,
+      "sellTx": 1202434,
+      "volUsd": 319350067.6622138
+    },
+    {
+      "symbol": "GRAM",
+      "buyTx": 314,
+      "sellTx": 358,
+      "volUsd": 76538.66920457571
+    },
+    {
+      "symbol": "UTYA",
+      "buyTx": 70,
+      "sellTx": 59,
+      "volUsd": 7359.923346642442,
+      "buyUsd": 3940.08957289518,
+      "sellUsd": 3458.9009782463722
+    },
+    {
+      "symbol": "GROYP",
+      "buyTx": 4,
+      "sellTx": 2,
+      "volUsd": 92.6305095413,
+      "buyUsd": 63.838292127632,
+      "sellUsd": 28.79221741370329
+    },
+    {
+      "symbol": "ONDO",
+      "buyTx": 745,
+      "sellTx": 898,
+      "volUsd": 1282548.6830966035,
+      "buyUsd": 128829.2362702545,
+      "sellUsd": 174717.12176949778
+    }
+  ]
+}
