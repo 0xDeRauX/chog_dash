@@ -2,7 +2,7 @@
  "symbol": "ANSEM",
  "source": "ledger-forward",
  "ledgerStart": "2026-10-03",
- "indexedToDate": "2026-11-22",
+ "indexedToDate": "2026-11-23",
  "series": [
   {
    "date": "2026-07-25",
@@ -832,6 +832,22 @@
    "l0_50": 12388,
    "l50": 952,
    "realizedUsd": -938775,
+   "realizedBigUsd": 0,
+   "source": "ledger-forward"
+  },
+  {
+   "date": "2026-11-23",
+   "holders": 98176,
+   "airdrop": 84737,
+   "buyers": 13439,
+   "inProfit": 197,
+   "pctInProfit": 1.47,
+   "x10": 0,
+   "x2_10": 0,
+   "x1_2": 197,
+   "l0_50": 12289,
+   "l50": 953,
+   "realizedUsd": -928539,
    "realizedBigUsd": 0,
    "source": "ledger-forward"
   }
