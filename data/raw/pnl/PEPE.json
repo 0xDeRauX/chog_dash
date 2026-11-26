@@ -1,8 +1,8 @@
 {
  "symbol": "PEPE",
  "source": "ledger",
- "indexedToBlock": 26493920,
- "indexedToDate": "2026-11-24",
+ "indexedToBlock": 26501000,
+ "indexedToDate": "2026-11-25",
  "series": [
   {
    "date": "2023-04-14",
@@ -30386,6 +30386,29 @@
    },
    "realizedUsd": -2028220,
    "realizedBigUsd": -1939161
+  },
+  {
+   "date": "2026-11-25",
+   "holders": 447891,
+   "airdrop": 47302,
+   "buyers": 400589,
+   "inProfit": 77703,
+   "pctInProfit": 19.4,
+   "x10": 4962,
+   "x2_10": 38804,
+   "x1_2": 33937,
+   "l0_50": 104728,
+   "l50": 218158,
+   "holdersOnchain": 575649,
+   "tiers": {
+    "lt50": 453496,
+    "t50_500": 87196,
+    "t500_5k": 29120,
+    "t5k_50k": 4940,
+    "gt50k": 897
+   },
+   "realizedUsd": -2345546,
+   "realizedBigUsd": -2258674
   }
  ]
 }
