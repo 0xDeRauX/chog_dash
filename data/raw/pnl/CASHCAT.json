@@ -1,8 +1,8 @@
 {
  "symbol": "CASHCAT",
  "source": "ledger",
- "indexedToBlock": 125137931,
- "indexedToDate": "2026-11-27",
+ "indexedToBlock": 125867906,
+ "indexedToDate": "2026-11-28",
  "series": [
   {
    "date": "2026-06-26",
@@ -3525,49 +3525,72 @@
   },
   {
    "date": "2026-11-26",
-   "holders": 81153,
+   "holders": 81150,
    "airdrop": 24194,
-   "buyers": 56959,
-   "inProfit": 3748,
+   "buyers": 56956,
+   "inProfit": 3747,
    "pctInProfit": 6.58,
    "x10": 1279,
    "x2_10": 327,
-   "x1_2": 2142,
-   "l0_50": 7012,
+   "x1_2": 2141,
+   "l0_50": 7010,
    "l50": 46199,
-   "holdersOnchain": 114094,
+   "holdersOnchain": 114091,
    "tiers": {
-    "lt50": 107118,
+    "lt50": 107117,
     "t50_500": 4477,
     "t500_5k": 1880,
-    "t5k_50k": 503,
+    "t5k_50k": 501,
     "gt50k": 116
    },
-   "realizedUsd": -68274,
-   "realizedBigUsd": -61300
+   "realizedUsd": -66632,
+   "realizedBigUsd": -61705
   },
   {
    "date": "2026-11-27",
-   "holders": 81670,
+   "holders": 81667,
    "airdrop": 24250,
-   "buyers": 57420,
-   "inProfit": 4370,
+   "buyers": 57417,
+   "inProfit": 4369,
    "pctInProfit": 7.61,
    "x10": 1292,
    "x2_10": 358,
-   "x1_2": 2720,
-   "l0_50": 7521,
+   "x1_2": 2719,
+   "l0_50": 7519,
    "l50": 45529,
-   "holdersOnchain": 114210,
+   "holdersOnchain": 114207,
    "tiers": {
     "lt50": 107019,
     "t50_500": 4592,
-    "t500_5k": 1947,
-    "t5k_50k": 529,
+    "t500_5k": 1946,
+    "t5k_50k": 527,
     "gt50k": 123
    },
-   "realizedUsd": -34725,
-   "realizedBigUsd": -25480
+   "realizedUsd": -32061,
+   "realizedBigUsd": -27207
+  },
+  {
+   "date": "2026-11-28",
+   "holders": 81087,
+   "airdrop": 24168,
+   "buyers": 56919,
+   "inProfit": 3375,
+   "pctInProfit": 5.93,
+   "x10": 1274,
+   "x2_10": 333,
+   "x1_2": 1768,
+   "l0_50": 7132,
+   "l50": 46412,
+   "holdersOnchain": 114198,
+   "tiers": {
+    "lt50": 107233,
+    "t50_500": 4490,
+    "t500_5k": 1866,
+    "t5k_50k": 494,
+    "gt50k": 115
+   },
+   "realizedUsd": -160527,
+   "realizedBigUsd": 47330
   }
  ]
 }

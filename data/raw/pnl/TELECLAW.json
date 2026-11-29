@@ -1,6 +1,6 @@
 {
  "symbol": "TELECLAW",
- "indexedToDate": "2026-11-28",
+ "indexedToDate": "2026-11-29",
  "source": "toncenter",
  "series": [
   {
@@ -4341,6 +4341,22 @@
   },
   {
    "date": "2026-11-28",
+   "holders": 580,
+   "airdrop": 0,
+   "buyers": 580,
+   "inProfit": 50,
+   "pctInProfit": 8.6,
+   "x10": 21,
+   "x2_10": 17,
+   "x1_2": 12,
+   "l0_50": 94,
+   "l50": 436,
+   "realizedUsd": 0,
+   "realizedBigUsd": 0,
+   "source": "ton-hist"
+  },
+  {
+   "date": "2026-11-29",
    "holders": 580,
    "airdrop": 0,
    "buyers": 580,
