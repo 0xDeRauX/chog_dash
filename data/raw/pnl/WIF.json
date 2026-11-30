@@ -2,7 +2,7 @@
  "symbol": "WIF",
  "source": "ledger-forward",
  "ledgerStart": "2026-10-03",
- "indexedToDate": "2026-11-29",
+ "indexedToDate": "2026-11-30",
  "series": [
   {
    "date": "2023-12-15",
@@ -17145,6 +17145,22 @@
    "l0_50": 8365,
    "l50": 0,
    "realizedUsd": -31077,
+   "realizedBigUsd": 0,
+   "source": "ledger-forward"
+  },
+  {
+   "date": "2026-11-30",
+   "holders": 150625,
+   "airdrop": 142071,
+   "buyers": 8554,
+   "inProfit": 29,
+   "pctInProfit": 0.34,
+   "x10": 0,
+   "x2_10": 0,
+   "x1_2": 29,
+   "l0_50": 8525,
+   "l50": 0,
+   "realizedUsd": -31070,
    "realizedBigUsd": 0,
    "source": "ledger-forward"
   }
