@@ -1,8 +1,8 @@
 {
  "symbol": "CASHCAT",
  "source": "ledger",
- "indexedToBlock": 126786292,
- "indexedToDate": "2026-11-29",
+ "indexedToBlock": 127865922,
+ "indexedToDate": "2026-12-01",
  "series": [
   {
    "date": "2026-06-26",
@@ -3535,9 +3535,9 @@
    "x1_2": 2142,
    "l0_50": 7013,
    "l50": 46199,
-   "holdersOnchain": 114095,
+   "holdersOnchain": 114094,
    "tiers": {
-    "lt50": 107118,
+    "lt50": 107117,
     "t50_500": 4478,
     "t500_5k": 1880,
     "t5k_50k": 503,
@@ -3594,26 +3594,72 @@
   },
   {
    "date": "2026-11-29",
-   "holders": 81836,
+   "holders": 81835,
    "airdrop": 24259,
-   "buyers": 57577,
+   "buyers": 57576,
    "inProfit": 4769,
    "pctInProfit": 8.28,
    "x10": 1293,
    "x2_10": 366,
    "x1_2": 3110,
-   "l0_50": 7527,
+   "l0_50": 7526,
    "l50": 45281,
-   "holdersOnchain": 114278,
+   "holdersOnchain": 114276,
    "tiers": {
-    "lt50": 106972,
-    "t50_500": 4648,
+    "lt50": 106971,
+    "t50_500": 4647,
     "t500_5k": 1994,
     "t5k_50k": 541,
     "gt50k": 123
    },
    "realizedUsd": -143938,
    "realizedBigUsd": 1363
+  },
+  {
+   "date": "2026-11-30",
+   "holders": 83603,
+   "airdrop": 24451,
+   "buyers": 59152,
+   "inProfit": 7502,
+   "pctInProfit": 12.68,
+   "x10": 1326,
+   "x2_10": 575,
+   "x1_2": 5601,
+   "l0_50": 14383,
+   "l50": 37267,
+   "holdersOnchain": 114788,
+   "tiers": {
+    "lt50": 106725,
+    "t50_500": 5084,
+    "t500_5k": 2181,
+    "t5k_50k": 642,
+    "gt50k": 156
+   },
+   "realizedUsd": -135973,
+   "realizedBigUsd": -23655
+  },
+  {
+   "date": "2026-12-01",
+   "holders": 83546,
+   "airdrop": 24441,
+   "buyers": 59105,
+   "inProfit": 7474,
+   "pctInProfit": 12.65,
+   "x10": 1326,
+   "x2_10": 570,
+   "x1_2": 5578,
+   "l0_50": 14416,
+   "l50": 37215,
+   "holdersOnchain": 114748,
+   "tiers": {
+    "lt50": 106676,
+    "t50_500": 5086,
+    "t500_5k": 2189,
+    "t5k_50k": 643,
+    "gt50k": 154
+   },
+   "realizedUsd": -51773,
+   "realizedBigUsd": -104925
   }
  ]
 }
