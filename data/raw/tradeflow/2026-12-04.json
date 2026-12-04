@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-04",
+  "results": [
+    {
+      "symbol": "CHOG",
+      "buyTx": 145,
+      "sellTx": 172,
+      "volUsd": 3937.6177069083005,
+      "buyUsd": 2221.9686349107164,
+      "sellUsd": 1331.2846471484772
+    },
+    {
+      "symbol": "PEPE",
+      "buyTx": 781,
+      "sellTx": 921,
+      "volUsd": 2971398.729454933
+    },
+    {
+      "symbol": "WIF",
+      "buyTx": 10044,
+      "sellTx": 10664,
+      "volUsd": 594762.8804617538
+    },
+    {
+      "symbol": "BONK",
+      "buyTx": 13528,
+      "sellTx": 12400,
+      "volUsd": 623611.9729597546
+    },
+    {
+      "symbol": "BRETT",
+      "buyTx": 741,
+      "sellTx": 1357,
+      "volUsd": 107531.36737831551,
+      "buyUsd": 17568.083165867767,
+      "sellUsd": 26951.293950611107
+    },
+    {
+      "symbol": "PENGU",
+      "buyTx": 8653,
+      "sellTx": 10430,
+      "volUsd": 1307425.3833948812
+    },
+    {
+      "symbol": "FARTCOIN",
+      "buyTx": 8132,
+      "sellTx": 8125,
+      "volUsd": 813625.1207491019
+    },
+    {
+      "symbol": "ANSEM",
+      "buyTx": 8008,
+      "sellTx": 7675,
+      "volUsd": 1609709.406807865
+    },
+    {
+      "symbol": "CASHCAT",
+      "buyTx": 12514,
+      "sellTx": 14947,
+      "volUsd": 3517877.54301645
+    },
+    {
+      "symbol": "ETH",
+      "buyTx": 30893,
+      "sellTx": 27493,
+      "volUsd": 419141578.31710184
+    },
+    {
+      "symbol": "SOL",
+      "buyTx": 357493,
+      "sellTx": 396347,
+      "volUsd": 391972783.1537074,
+      "buyUsd": 1088904.7142850494,
+      "sellUsd": 1303990.6648121807
+    },
+    {
+      "symbol": "GRAM",
+      "buyTx": 20959,
+      "sellTx": 25119,
+      "volUsd": 4302965.926035019
+    },
+    {
+      "symbol": "UTYA",
+      "buyTx": 683,
+      "sellTx": 597,
+      "volUsd": 200072.67672303226,
+      "buyUsd": 37631.7753208041,
+      "sellUsd": 43870.73338349458
+    },
+    {
+      "symbol": "GROYP",
+      "buyTx": 136,
+      "sellTx": 130,
+      "volUsd": 9634.519627535,
+      "buyUsd": 2500.6826442737897,
+      "sellUsd": 3038.434385570336
+    },
+    {
+      "symbol": "GRAMMING",
+      "buyTx": 16,
+      "sellTx": 10,
+      "volUsd": 937.4473285873,
+      "buyUsd": 593.7577344311023,
+      "sellUsd": 336.9830119725076
+    },
+    {
+      "symbol": "BUDDY",
+      "buyTx": 28,
+      "sellTx": 37,
+      "volUsd": 2159.1456501138,
+      "buyUsd": 630.856042726224,
+      "sellUsd": 705.4772183815205
+    },
+    {
+      "symbol": "TELECLAW",
+      "buyTx": 0,
+      "sellTx": 3,
+      "volUsd": 215.0136840409,
+      "buyUsd": 0,
+      "sellUsd": 215.0136840409389
+    },
+    {
+      "symbol": "CHERRY",
+      "buyTx": 71,
+      "sellTx": 67,
+      "volUsd": 12920.8142149583,
+      "buyUsd": 6161.082999132132,
+      "sellUsd": 5716.281912377676
+    },
+    {
+      "symbol": "ONDO",
+      "buyTx": 791,
+      "sellTx": 1011,
+      "volUsd": 1125124.2888264337
+    }
+  ]
+}
