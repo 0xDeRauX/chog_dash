@@ -1,8 +1,8 @@
 {
  "symbol": "CHOG",
  "source": "ledger",
- "indexedToBlock": 127900984,
- "indexedToDate": "2026-12-03",
+ "indexedToBlock": 128196184,
+ "indexedToDate": "2026-12-04",
  "series": [
   {
    "date": "2025-11-25",
@@ -8595,7 +8595,7 @@
     "t5k_50k": 16,
     "gt50k": 1
    },
-   "realizedUsd": -4472,
+   "realizedUsd": -4473,
    "realizedBigUsd": 0
   },
   {
@@ -8619,6 +8619,29 @@
     "gt50k": 1
    },
    "realizedUsd": 451,
+   "realizedBigUsd": 0
+  },
+  {
+   "date": "2026-12-04",
+   "holders": 25375,
+   "airdrop": 21342,
+   "buyers": 4033,
+   "inProfit": 185,
+   "pctInProfit": 4.59,
+   "x10": 60,
+   "x2_10": 12,
+   "x1_2": 113,
+   "l0_50": 859,
+   "l50": 2989,
+   "holdersOnchain": 33923,
+   "tiers": {
+    "lt50": 33228,
+    "t50_500": 486,
+    "t500_5k": 188,
+    "t5k_50k": 20,
+    "gt50k": 1
+   },
+   "realizedUsd": -1979,
    "realizedBigUsd": 0
   }
  ]
