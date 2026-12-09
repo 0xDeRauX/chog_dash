@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-09",
+  "results": [
+    {
+      "symbol": "CHOG",
+      "coingeckoId": "chog",
+      "priceUsd": 0.00053173,
+      "change24h": 2.6362833941269836,
+      "marketCap": 531730.7564567704,
+      "volume24h": 2088.544171242769
+    },
+    {
+      "symbol": "PEPE",
+      "coingeckoId": "pepe",
+      "priceUsd": 0.00000364,
+      "change24h": -3.278606375707898,
+      "marketCap": 1533117819.9683037,
+      "volume24h": 300570632.9042636
+    },
+    {
+      "symbol": "WIF",
+      "coingeckoId": "dogwifcoin",
+      "priceUsd": 0.114807,
+      "change24h": -5.763855682154697,
+      "marketCap": 114686981.80523244,
+      "volume24h": 34855663.05975604
+    },
+    {
+      "symbol": "BONK",
+      "coingeckoId": "bonk",
+      "priceUsd": 0.0000019,
+      "change24h": -0.539715239161896,
+      "marketCap": 167011693.067254,
+      "volume24h": 17981205.182788383
+    },
+    {
+      "symbol": "BRETT",
+      "coingeckoId": "based-brett",
+      "priceUsd": 0.00269953,
+      "change24h": -4.527184754435529,
+      "marketCap": 26750782.702243596,
+      "volume24h": 1364825.6699754442
+    },
+    {
+      "symbol": "PENGU",
+      "coingeckoId": "pudgy-penguins",
+      "priceUsd": 0.00330324,
+      "change24h": -2.9504823774214635,
+      "marketCap": 207642986.7971161,
+      "volume24h": 57613191.532055296
+    },
+    {
+      "symbol": "FARTCOIN",
+      "coingeckoId": "fartcoin",
+      "priceUsd": 0.056524,
+      "change24h": -4.9563867621464945,
+      "marketCap": 56514508.96494323,
+      "volume24h": 11399777.063139623
+    },
+    {
+      "symbol": "ANSEM",
+      "coingeckoId": "the-black-bull",
+      "priceUsd": 0.02141234,
+      "change24h": 3.478229948630296,
+      "marketCap": 9574222.141241033,
+      "volume24h": 1052886.596886358
+    },
+    {
+      "symbol": "CASHCAT",
+      "coingeckoId": "cash-cat",
+      "priceUsd": 0.052395,
+      "change24h": 14.036467404792278,
+      "marketCap": 51734418.705318734,
+      "volume24h": 16224507.406264719
+    },
+    {
+      "symbol": "BTC",
+      "coingeckoId": "bitcoin",
+      "priceUsd": 50127,
+      "change24h": 5.5968278497865915,
+      "marketCap": 1008718291847.8044,
+      "volume24h": 39733229910.08541
+    },
+    {
+      "symbol": "ETH",
+      "coingeckoId": "ethereum",
+      "priceUsd": 1506.24,
+      "change24h": 5.156012182728486,
+      "marketCap": 184215505894.04782,
+      "volume24h": 14152391182.995068
+    },
+    {
+      "symbol": "SOL",
+      "coingeckoId": "solana",
+      "priceUsd": 61.94,
+      "change24h": 3.2936190981480875,
+      "marketCap": 36785656441.11697,
+      "volume24h": 3587408409.358993
+    },
+    {
+      "symbol": "GRAM",
+      "coingeckoId": "the-open-network",
+      "priceUsd": 0.775991,
+      "change24h": 1.849056813480549,
+      "marketCap": 2255751243.2657733,
+      "volume24h": 34470923.01017431
+    },
+    {
+      "symbol": "UTYA",
+      "coingeckoId": "utya",
+      "priceUsd": 0.01856907,
+      "change24h": -2.8883257692207724,
+      "marketCap": 18569072.33987529,
+      "volume24h": 361869.04803971865
+    },
+    {
+      "symbol": "GROYP",
+      "coingeckoId": "groyper-3",
+      "priceUsd": 0.01776829,
+      "change24h": 0.8412008737472233,
+      "marketCap": 847937.4578854918,
+      "volume24h": 2224.232358644718
+    },
+    {
+      "symbol": "GRAMMING",
+      "coingeckoId": "gramming",
+      "priceUsd": 0.00002011,
+      "change24h": 4.530983234128012,
+      "marketCap": 20114.919332449103,
+      "volume24h": 157.90178633775153
+    },
+    {
+      "symbol": "BUDDY",
+      "priceUsd": null,
+      "change24h": null,
+      "marketCap": null,
+      "volume24h": null
+    },
+    {
+      "symbol": "TELECLAW",
+      "priceUsd": null,
+      "change24h": null,
+      "marketCap": null,
+      "volume24h": null
+    },
+    {
+      "symbol": "CHERRY",
+      "priceUsd": null,
+      "change24h": null,
+      "marketCap": null,
+      "volume24h": null
+    },
+    {
+      "symbol": "XRP",
+      "coingeckoId": "ripple",
+      "priceUsd": 0.814596,
+      "change24h": 2.9533747200889806,
+      "marketCap": 51927752479.99044,
+      "volume24h": 1848097927.0485375
+    },
+    {
+      "symbol": "SUI",
+      "coingeckoId": "sui",
+      "priceUsd": 0.594343,
+      "change24h": 0.10179287928929058,
+      "marketCap": 2472224606.388376,
+      "volume24h": 247693190.83376288
+    },
+    {
+      "symbol": "MON",
+      "coingeckoId": "monad",
+      "priceUsd": 0.00722975,
+      "change24h": -5.179302437086395,
+      "marketCap": 187030914.7370933,
+      "volume24h": 22746026.610711057
+    },
+    {
+      "symbol": "HYPE",
+      "coingeckoId": "hyperliquid",
+      "priceUsd": 62.94,
+      "change24h": 5.354697269870072,
+      "marketCap": 14953140754.983063,
+      "volume24h": 1019275776.1639323
+    },
+    {
+      "symbol": "TAO",
+      "coingeckoId": "bittensor",
+      "priceUsd": 148.91,
+      "change24h": -1.3302720698919344,
+      "marketCap": 1747120945.6800232,
+      "volume24h": 111612288.37832248
+    },
+    {
+      "symbol": "AKT",
+      "coingeckoId": "akash-network",
+      "priceUsd": 0.406506,
+      "change24h": -2.146510627182657,
+      "marketCap": 122227367.12465863,
+      "volume24h": 1604922.4552712592
+    },
+    {
+      "symbol": "STRK",
+      "coingeckoId": "starknet",
+      "priceUsd": 0.04345066,
+      "change24h": -11.445133045940956,
+      "marketCap": 343515090.04540426,
+      "volume24h": 231143541.96197942
+    },
+    {
+      "symbol": "ZEC",
+      "coingeckoId": "zcash",
+      "priceUsd": 754.96,
+      "change24h": -1.368463342227572,
+      "marketCap": 12899637624.841404,
+      "volume24h": 636308961.6311096
+    },
+    {
+      "symbol": "ONDO",
+      "coingeckoId": "ondo-finance",
+      "priceUsd": 0.229976,
+      "change24h": 1.7249454673967473,
+      "marketCap": 1119775617.8023486,
+      "volume24h": 108048763.48234895
+    },
+    {
+      "symbol": "XMR",
+      "coingeckoId": "monero",
+      "priceUsd": 349.91,
+      "change24h": 2.3000626484280717,
+      "marketCap": 6593986356.161584,
+      "volume24h": 51826066.55432099
+    },
+    {
+      "symbol": "NEAR",
+      "coingeckoId": "near",
+      "priceUsd": 2.77,
+      "change24h": -7.33556992014973,
+      "marketCap": 3645708232.57082,
+      "volume24h": 703402666.405682
+    }
+  ]
+}

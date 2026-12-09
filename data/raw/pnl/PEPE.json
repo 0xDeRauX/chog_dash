@@ -1,8 +1,8 @@
 {
  "symbol": "PEPE",
  "source": "ledger",
- "indexedToBlock": 26587658,
- "indexedToDate": "2026-12-07",
+ "indexedToBlock": 26595583,
+ "indexedToDate": "2026-12-08",
  "series": [
   {
    "date": "2023-04-14",
@@ -30070,20 +30070,20 @@
    "holders": 456249,
    "airdrop": 48598,
    "buyers": 407651,
-   "inProfit": 144418,
+   "inProfit": 144419,
    "pctInProfit": 35.43,
    "x10": 6326,
    "x2_10": 52100,
-   "x1_2": 85992,
-   "l0_50": 138811,
+   "x1_2": 85993,
+   "l0_50": 138810,
    "l50": 124422,
    "holdersOnchain": 581681,
    "tiers": {
-    "lt50": 439762,
+    "lt50": 439761,
     "t50_500": 96358,
     "t500_5k": 37336,
     "t5k_50k": 7065,
-    "gt50k": 1160
+    "gt50k": 1161
    },
    "realizedUsd": 346621,
    "realizedBigUsd": 379876
@@ -30104,12 +30104,12 @@
    "tiers": {
     "lt50": 437751,
     "t50_500": 92909,
-    "t500_5k": 33708,
+    "t500_5k": 33707,
     "t5k_50k": 6067,
-    "gt50k": 1059
+    "gt50k": 1060
    },
-   "realizedUsd": -2009987,
-   "realizedBigUsd": -1939174
+   "realizedUsd": -2040173,
+   "realizedBigUsd": -1969361
   },
   {
    "date": "2026-11-13",
@@ -30127,35 +30127,35 @@
    "tiers": {
     "lt50": 436193,
     "t50_500": 93938,
-    "t500_5k": 34467,
+    "t500_5k": 34466,
     "t5k_50k": 6264,
-    "gt50k": 1076
+    "gt50k": 1077
    },
-   "realizedUsd": -1187941,
-   "realizedBigUsd": -1145171
+   "realizedUsd": -1175350,
+   "realizedBigUsd": -1132558
   },
   {
    "date": "2026-11-14",
    "holders": 445886,
    "airdrop": 47378,
    "buyers": 398508,
-   "inProfit": 117044,
+   "inProfit": 117043,
    "pctInProfit": 29.37,
    "x10": 5738,
    "x2_10": 44750,
-   "x1_2": 66556,
-   "l0_50": 117485,
+   "x1_2": 66555,
+   "l0_50": 117486,
    "l50": 163979,
    "holdersOnchain": 572311,
    "tiers": {
     "lt50": 439030,
     "t50_500": 92769,
-    "t500_5k": 33468,
+    "t500_5k": 33467,
     "t5k_50k": 6004,
-    "gt50k": 1040
+    "gt50k": 1041
    },
-   "realizedUsd": -1536390,
-   "realizedBigUsd": -1473764
+   "realizedUsd": -1626588,
+   "realizedBigUsd": -1564007
   },
   {
    "date": "2026-11-15",
@@ -30171,37 +30171,37 @@
    "l50": 182087,
    "holdersOnchain": 572790,
    "tiers": {
-    "lt50": 443184,
+    "lt50": 443183,
     "t50_500": 91018,
     "t500_5k": 31967,
     "t5k_50k": 5641,
-    "gt50k": 980
+    "gt50k": 981
    },
-   "realizedUsd": -1910977,
-   "realizedBigUsd": -1822015
+   "realizedUsd": -1859576,
+   "realizedBigUsd": -1770908
   },
   {
    "date": "2026-11-16",
    "holders": 446000,
    "airdrop": 47335,
    "buyers": 398665,
-   "inProfit": 95976,
+   "inProfit": 95975,
    "pctInProfit": 24.07,
    "x10": 5419,
    "x2_10": 42245,
-   "x1_2": 48312,
-   "l0_50": 110629,
+   "x1_2": 48311,
+   "l0_50": 110630,
    "l50": 192060,
    "holdersOnchain": 573062,
    "tiers": {
     "lt50": 445800,
     "t50_500": 89870,
-    "t500_5k": 31020,
+    "t500_5k": 31019,
     "t5k_50k": 5415,
-    "gt50k": 957
+    "gt50k": 958
    },
-   "realizedUsd": -1692235,
-   "realizedBigUsd": -1617069
+   "realizedUsd": -1667943,
+   "realizedBigUsd": -1592778
   },
   {
    "date": "2026-11-17",
@@ -30217,14 +30217,14 @@
    "l50": 195434,
    "holdersOnchain": 573397,
    "tiers": {
-    "lt50": 446798,
+    "lt50": 446797,
     "t50_500": 89506,
     "t500_5k": 30783,
     "t5k_50k": 5360,
-    "gt50k": 950
+    "gt50k": 951
    },
-   "realizedUsd": -1652536,
-   "realizedBigUsd": -1562276
+   "realizedUsd": -1757607,
+   "realizedBigUsd": -1667397
   },
   {
    "date": "2026-11-18",
@@ -30242,12 +30242,12 @@
    "tiers": {
     "lt50": 447392,
     "t50_500": 89331,
-    "t500_5k": 30624,
+    "t500_5k": 30623,
     "t5k_50k": 5319,
-    "gt50k": 950
+    "gt50k": 951
    },
-   "realizedUsd": -3803801,
-   "realizedBigUsd": -3731432
+   "realizedUsd": -3829977,
+   "realizedBigUsd": -3757608
   },
   {
    "date": "2026-11-19",
@@ -30265,12 +30265,12 @@
    "tiers": {
     "lt50": 446558,
     "t50_500": 90014,
-    "t500_5k": 31002,
+    "t500_5k": 31001,
     "t5k_50k": 5406,
-    "gt50k": 967
+    "gt50k": 968
    },
-   "realizedUsd": -2179370,
-   "realizedBigUsd": -2098769
+   "realizedUsd": -1814106,
+   "realizedBigUsd": -1733482
   },
   {
    "date": "2026-11-20",
@@ -30288,35 +30288,35 @@
    "tiers": {
     "lt50": 452681,
     "t50_500": 86767,
-    "t500_5k": 28909,
+    "t500_5k": 28908,
     "t5k_50k": 4909,
-    "gt50k": 887
+    "gt50k": 888
    },
-   "realizedUsd": -2187892,
-   "realizedBigUsd": -1963390
+   "realizedUsd": -2597860,
+   "realizedBigUsd": -2373644
   },
   {
    "date": "2026-11-21",
    "holders": 446861,
    "airdrop": 47320,
    "buyers": 399541,
-   "inProfit": 81252,
+   "inProfit": 81251,
    "pctInProfit": 20.34,
    "x10": 4988,
    "x2_10": 39478,
-   "x1_2": 36786,
-   "l0_50": 101891,
+   "x1_2": 36785,
+   "l0_50": 101892,
    "l50": 216398,
    "holdersOnchain": 574485,
    "tiers": {
     "lt50": 452213,
     "t50_500": 87217,
-    "t500_5k": 29181,
+    "t500_5k": 29180,
     "t5k_50k": 4974,
-    "gt50k": 900
+    "gt50k": 901
    },
-   "realizedUsd": -1845787,
-   "realizedBigUsd": -1741351
+   "realizedUsd": -1854323,
+   "realizedBigUsd": -1749844
   },
   {
    "date": "2026-11-22",
@@ -30332,37 +30332,37 @@
    "l50": 217748,
    "holdersOnchain": 574691,
    "tiers": {
-    "lt50": 452615,
+    "lt50": 452614,
     "t50_500": 87133,
     "t500_5k": 29100,
     "t5k_50k": 4954,
-    "gt50k": 889
+    "gt50k": 890
    },
-   "realizedUsd": -4351649,
-   "realizedBigUsd": -4284451
+   "realizedUsd": -4250907,
+   "realizedBigUsd": -4183723
   },
   {
    "date": "2026-11-23",
    "holders": 447445,
    "airdrop": 47318,
    "buyers": 400127,
-   "inProfit": 84577,
+   "inProfit": 84576,
    "pctInProfit": 21.14,
    "x10": 5040,
    "x2_10": 40292,
-   "x1_2": 39245,
-   "l0_50": 104571,
+   "x1_2": 39244,
+   "l0_50": 104572,
    "l50": 210979,
    "holdersOnchain": 575013,
    "tiers": {
     "lt50": 451227,
     "t50_500": 88060,
-    "t500_5k": 29727,
+    "t500_5k": 29726,
     "t5k_50k": 5090,
-    "gt50k": 909
+    "gt50k": 910
    },
-   "realizedUsd": -3051546,
-   "realizedBigUsd": -2960729
+   "realizedUsd": -3101107,
+   "realizedBigUsd": -3010291
   },
   {
    "date": "2026-11-24",
@@ -30380,162 +30380,162 @@
    "tiers": {
     "lt50": 452426,
     "t50_500": 87641,
-    "t500_5k": 29424,
+    "t500_5k": 29423,
     "t5k_50k": 5015,
-    "gt50k": 905
+    "gt50k": 906
    },
-   "realizedUsd": -2031978,
-   "realizedBigUsd": -1942371
+   "realizedUsd": -2154722,
+   "realizedBigUsd": -2065144
   },
   {
    "date": "2026-11-25",
-   "holders": 447889,
+   "holders": 447888,
    "airdrop": 47302,
-   "buyers": 400587,
+   "buyers": 400586,
    "inProfit": 77702,
    "pctInProfit": 19.4,
    "x10": 4962,
    "x2_10": 38804,
    "x1_2": 33936,
-   "l0_50": 104727,
+   "l0_50": 104726,
    "l50": 218158,
    "holdersOnchain": 575644,
    "tiers": {
-    "lt50": 453492,
+    "lt50": 453493,
     "t50_500": 87196,
-    "t500_5k": 29120,
+    "t500_5k": 29119,
     "t5k_50k": 4939,
     "gt50k": 897
    },
-   "realizedUsd": -2363440,
-   "realizedBigUsd": -2273535
+   "realizedUsd": -2409591,
+   "realizedBigUsd": -2319708
   },
   {
    "date": "2026-11-26",
-   "holders": 448277,
+   "holders": 448276,
    "airdrop": 47312,
-   "buyers": 400965,
-   "inProfit": 84226,
+   "buyers": 400964,
+   "inProfit": 84225,
    "pctInProfit": 21.01,
    "x10": 5023,
    "x2_10": 40086,
-   "x1_2": 39117,
+   "x1_2": 39116,
    "l0_50": 104447,
    "l50": 212292,
    "holdersOnchain": 575949,
    "tiers": {
-    "lt50": 452248,
+    "lt50": 452249,
     "t50_500": 88035,
-    "t500_5k": 29679,
+    "t500_5k": 29678,
     "t5k_50k": 5071,
     "gt50k": 916
    },
-   "realizedUsd": -1253813,
+   "realizedUsd": -1253859,
    "realizedBigUsd": -1190279
   },
   {
    "date": "2026-11-27",
-   "holders": 448942,
+   "holders": 448941,
    "airdrop": 47312,
-   "buyers": 401630,
-   "inProfit": 84896,
+   "buyers": 401629,
+   "inProfit": 84895,
    "pctInProfit": 21.14,
    "x10": 5036,
    "x2_10": 40252,
-   "x1_2": 39608,
+   "x1_2": 39607,
    "l0_50": 105893,
    "l50": 210841,
    "holdersOnchain": 576625,
    "tiers": {
-    "lt50": 452459,
+    "lt50": 452460,
     "t50_500": 88312,
-    "t500_5k": 29840,
+    "t500_5k": 29839,
     "t5k_50k": 5095,
     "gt50k": 919
    },
-   "realizedUsd": -1601544,
+   "realizedUsd": -1601552,
    "realizedBigUsd": -1533884
   },
   {
    "date": "2026-11-28",
-   "holders": 449441,
+   "holders": 449440,
    "airdrop": 47311,
-   "buyers": 402130,
+   "buyers": 402129,
    "inProfit": 77662,
    "pctInProfit": 19.31,
    "x10": 4960,
    "x2_10": 38791,
    "x1_2": 33911,
-   "l0_50": 106414,
+   "l0_50": 106413,
    "l50": 218054,
    "holdersOnchain": 577276,
    "tiers": {
-    "lt50": 454664,
+    "lt50": 454665,
     "t50_500": 87542,
-    "t500_5k": 29228,
+    "t500_5k": 29227,
     "t5k_50k": 4940,
     "gt50k": 902
    },
-   "realizedUsd": -1666378,
+   "realizedUsd": -1666339,
    "realizedBigUsd": -1605898
   },
   {
    "date": "2026-11-29",
-   "holders": 450025,
+   "holders": 450024,
    "airdrop": 47312,
-   "buyers": 402713,
-   "inProfit": 84540,
+   "buyers": 402712,
+   "inProfit": 84539,
    "pctInProfit": 20.99,
    "x10": 5024,
    "x2_10": 40128,
-   "x1_2": 39388,
+   "x1_2": 39387,
    "l0_50": 106779,
    "l50": 211394,
    "holdersOnchain": 577771,
    "tiers": {
-    "lt50": 453448,
+    "lt50": 453449,
     "t50_500": 88465,
-    "t500_5k": 29843,
+    "t500_5k": 29842,
     "t5k_50k": 5089,
     "gt50k": 926
    },
-   "realizedUsd": -824035,
+   "realizedUsd": -824073,
    "realizedBigUsd": -761508
   },
   {
    "date": "2026-11-30",
-   "holders": 450338,
+   "holders": 450337,
    "airdrop": 47314,
-   "buyers": 403024,
+   "buyers": 403023,
    "inProfit": 83301,
    "pctInProfit": 20.67,
    "x10": 5007,
    "x2_10": 39991,
    "x1_2": 38303,
-   "l0_50": 106298,
+   "l0_50": 106297,
    "l50": 213425,
    "holdersOnchain": 578165,
    "tiers": {
-    "lt50": 454184,
+    "lt50": 454185,
     "t50_500": 88319,
-    "t500_5k": 29678,
+    "t500_5k": 29677,
     "t5k_50k": 5061,
     "gt50k": 923
    },
-   "realizedUsd": -1469367,
-   "realizedBigUsd": -1398322
+   "realizedUsd": -1468302,
+   "realizedBigUsd": -1397267
   },
   {
    "date": "2026-12-01",
-   "holders": 450138,
+   "holders": 450137,
    "airdrop": 47258,
-   "buyers": 402880,
+   "buyers": 402879,
    "inProfit": 83234,
    "pctInProfit": 20.66,
    "x10": 5007,
    "x2_10": 39959,
    "x1_2": 38268,
-   "l0_50": 106486,
+   "l0_50": 106485,
    "l50": 213160,
    "holdersOnchain": 578010,
    "tiers": {
@@ -30545,20 +30545,20 @@
     "t5k_50k": 5077,
     "gt50k": 920
    },
-   "realizedUsd": -1829538,
-   "realizedBigUsd": -1693105
+   "realizedUsd": -1832913,
+   "realizedBigUsd": -1696518
   },
   {
    "date": "2026-12-02",
-   "holders": 449896,
+   "holders": 449895,
    "airdrop": 47196,
-   "buyers": 402700,
+   "buyers": 402699,
    "inProfit": 81382,
    "pctInProfit": 20.21,
    "x10": 4983,
    "x2_10": 39439,
    "x1_2": 36960,
-   "l0_50": 106415,
+   "l0_50": 106414,
    "l50": 214903,
    "holdersOnchain": 577822,
    "tiers": {
@@ -30568,123 +30568,146 @@
     "t5k_50k": 5018,
     "gt50k": 917
    },
-   "realizedUsd": -2312244,
-   "realizedBigUsd": -2174815
+   "realizedUsd": -2312815,
+   "realizedBigUsd": -2175402
   },
   {
    "date": "2026-12-03",
-   "holders": 449798,
+   "holders": 449796,
    "airdrop": 47169,
-   "buyers": 402629,
-   "inProfit": 74246,
+   "buyers": 402627,
+   "inProfit": 74244,
    "pctInProfit": 18.44,
    "x10": 4845,
    "x2_10": 37610,
-   "x1_2": 31791,
+   "x1_2": 31789,
    "l0_50": 105329,
    "l50": 223054,
-   "holdersOnchain": 577908,
+   "holdersOnchain": 577907,
    "tiers": {
-    "lt50": 457029,
+    "lt50": 457030,
     "t50_500": 86777,
-    "t500_5k": 28438,
+    "t500_5k": 28437,
     "t5k_50k": 4775,
-    "gt50k": 889
+    "gt50k": 888
    },
-   "realizedUsd": -8901785,
-   "realizedBigUsd": -8650522
+   "realizedUsd": -8902962,
+   "realizedBigUsd": -8650504
   },
   {
    "date": "2026-12-04",
-   "holders": 449398,
+   "holders": 449395,
    "airdrop": 47034,
-   "buyers": 402364,
-   "inProfit": 73016,
+   "buyers": 402361,
+   "inProfit": 73015,
    "pctInProfit": 18.15,
    "x10": 4520,
    "x2_10": 36306,
-   "x1_2": 32190,
-   "l0_50": 103951,
+   "x1_2": 32189,
+   "l0_50": 103949,
    "l50": 225397,
-   "holdersOnchain": 577773,
+   "holdersOnchain": 577771,
    "tiers": {
-    "lt50": 458294,
-    "t50_500": 86201,
-    "t500_5k": 27709,
-    "t5k_50k": 4686,
-    "gt50k": 883
+    "lt50": 458295,
+    "t50_500": 86200,
+    "t500_5k": 27707,
+    "t5k_50k": 4685,
+    "gt50k": 884
    },
-   "realizedUsd": -1699884,
-   "realizedBigUsd": -1576387
+   "realizedUsd": -1698880,
+   "realizedBigUsd": -1576096
   },
   {
    "date": "2026-12-05",
-   "holders": 448877,
+   "holders": 448874,
    "airdrop": 46951,
-   "buyers": 401926,
+   "buyers": 401923,
    "inProfit": 62977,
    "pctInProfit": 15.67,
    "x10": 2480,
    "x2_10": 27365,
    "x1_2": 33132,
-   "l0_50": 97762,
+   "l0_50": 97759,
    "l50": 241187,
-   "holdersOnchain": 577860,
+   "holdersOnchain": 577858,
    "tiers": {
-    "lt50": 464767,
+    "lt50": 464766,
     "t50_500": 82725,
-    "t500_5k": 25400,
+    "t500_5k": 25399,
     "t5k_50k": 4180,
     "gt50k": 788
    },
-   "realizedUsd": -7237498,
-   "realizedBigUsd": -6984814
+   "realizedUsd": -7220313,
+   "realizedBigUsd": -6967011
   },
   {
    "date": "2026-12-06",
-   "holders": 450062,
-   "airdrop": 46996,
+   "holders": 450061,
+   "airdrop": 46995,
    "buyers": 403066,
-   "inProfit": 86165,
+   "inProfit": 86167,
    "pctInProfit": 21.38,
-   "x10": 4998,
+   "x10": 4999,
    "x2_10": 40104,
-   "x1_2": 41063,
-   "l0_50": 107163,
+   "x1_2": 41064,
+   "l0_50": 107161,
    "l50": 209738,
-   "holdersOnchain": 578219,
+   "holdersOnchain": 578218,
    "tiers": {
-    "lt50": 454150,
+    "lt50": 454149,
     "t50_500": 88549,
-    "t500_5k": 29506,
+    "t500_5k": 29505,
     "t5k_50k": 5088,
-    "gt50k": 926
+    "gt50k": 927
    },
-   "realizedUsd": -2395341,
-   "realizedBigUsd": -2277425
+   "realizedUsd": -2705716,
+   "realizedBigUsd": -2570440
   },
   {
    "date": "2026-12-07",
-   "holders": 450501,
-   "airdrop": 47008,
-   "buyers": 403493,
-   "inProfit": 93160,
+   "holders": 450498,
+   "airdrop": 47007,
+   "buyers": 403491,
+   "inProfit": 93159,
    "pctInProfit": 23.09,
-   "x10": 5266,
-   "x2_10": 41130,
-   "x1_2": 46764,
-   "l0_50": 111066,
+   "x10": 5267,
+   "x2_10": 41129,
+   "x1_2": 46763,
+   "l0_50": 111065,
    "l50": 199267,
-   "holdersOnchain": 578549,
+   "holdersOnchain": 578547,
    "tiers": {
-    "lt50": 452405,
+    "lt50": 452403,
     "t50_500": 89730,
     "t500_5k": 30194,
     "t5k_50k": 5263,
     "gt50k": 957
    },
-   "realizedUsd": -599825,
-   "realizedBigUsd": -549198
+   "realizedUsd": -230112,
+   "realizedBigUsd": -177357
+  },
+  {
+   "date": "2026-12-08",
+   "holders": 450624,
+   "airdrop": 46993,
+   "buyers": 403631,
+   "inProfit": 98766,
+   "pctInProfit": 24.47,
+   "x10": 5355,
+   "x2_10": 41868,
+   "x1_2": 51543,
+   "l0_50": 113034,
+   "l50": 191831,
+   "holdersOnchain": 578572,
+   "tiers": {
+    "lt50": 450854,
+    "t50_500": 90592,
+    "t500_5k": 30778,
+    "t5k_50k": 5373,
+    "gt50k": 975
+   },
+   "realizedUsd": 542398,
+   "realizedBigUsd": 575645
   }
  ]
 }
