@@ -1,8 +1,8 @@
 {
  "symbol": "CHOG",
  "source": "ledger",
- "indexedToBlock": 129714214,
- "indexedToDate": "2026-12-09",
+ "indexedToBlock": 130007518,
+ "indexedToDate": "2026-12-11",
  "series": [
   {
    "date": "2025-11-25",
@@ -8757,6 +8757,52 @@
     "gt50k": 1
    },
    "realizedUsd": -636,
+   "realizedBigUsd": 0
+  },
+  {
+   "date": "2026-12-10",
+   "holders": 25086,
+   "airdrop": 21217,
+   "buyers": 3869,
+   "inProfit": 74,
+   "pctInProfit": 1.91,
+   "x10": 55,
+   "x2_10": 11,
+   "x1_2": 8,
+   "l0_50": 422,
+   "l50": 3373,
+   "holdersOnchain": 33969,
+   "tiers": {
+    "lt50": 33377,
+    "t50_500": 420,
+    "t500_5k": 156,
+    "t5k_50k": 15,
+    "gt50k": 1
+   },
+   "realizedUsd": -10962,
+   "realizedBigUsd": 0
+  },
+  {
+   "date": "2026-12-11",
+   "holders": 25012,
+   "airdrop": 21176,
+   "buyers": 3836,
+   "inProfit": 75,
+   "pctInProfit": 1.96,
+   "x10": 55,
+   "x2_10": 10,
+   "x1_2": 10,
+   "l0_50": 346,
+   "l50": 3415,
+   "holdersOnchain": 33961,
+   "tiers": {
+    "lt50": 33414,
+    "t50_500": 411,
+    "t500_5k": 123,
+    "t5k_50k": 13,
+    "gt50k": 0
+   },
+   "realizedUsd": -5693,
    "realizedBigUsd": 0
   }
  ]
