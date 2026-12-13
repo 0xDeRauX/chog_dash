@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-12",
+  "results": [
+    {
+      "symbol": "CHOG",
+      "holders": 34098,
+      "flows": {
+        "accumulating": 291,
+        "distributing": 145,
+        "newHolders": 692,
+        "churned": 424
+      },
+      "tiers": {
+        "lt50": 33475,
+        "t50_500": 438,
+        "t500_5k": 166,
+        "t5k_50k": 18,
+        "gt50k": 1
+      }
+    },
+    {
+      "symbol": "PEPE",
+      "holders": 579866
+    },
+    {
+      "symbol": "WIF",
+      "holders": 265812,
+      "tiers": {
+        "lt50": 249765,
+        "t50_500": 12472,
+        "t500_5k": 2870,
+        "t5k_50k": 534,
+        "gt50k": 171
+      }
+    },
+    {
+      "symbol": "BONK",
+      "holders": 1021854,
+      "tiers": {
+        "lt50": 990289,
+        "t50_500": 25007,
+        "t500_5k": 4426,
+        "t5k_50k": 1904,
+        "gt50k": 228
+      }
+    },
+    {
+      "symbol": "PENGU",
+      "holders": 562975,
+      "tiers": {
+        "lt50": 533207,
+        "t50_500": 23118,
+        "t500_5k": 5071,
+        "t5k_50k": 1325,
+        "gt50k": 254
+      }
+    },
+    {
+      "symbol": "FARTCOIN",
+      "holders": 189054,
+      "tiers": {
+        "lt50": 178451,
+        "t50_500": 7868,
+        "t500_5k": 2159,
+        "t5k_50k": 455,
+        "gt50k": 121
+      }
+    },
+    {
+      "symbol": "ANSEM",
+      "holders": 154196,
+      "tiers": {
+        "lt50": 149344,
+        "t50_500": 3343,
+        "t500_5k": 1208,
+        "t5k_50k": 279,
+        "gt50k": 22
+      }
+    },
+    {
+      "symbol": "BTC",
+      "holders": 57264800
+    },
+    {
+      "symbol": "ETH",
+      "holders": 216686588
+    },
+    {
+      "symbol": "UTYA",
+      "holders": 12624,
+      "tiers": {
+        "lt50": 8896,
+        "t50_500": 1849,
+        "t500_5k": 1397,
+        "t5k_50k": 410,
+        "gt50k": 72
+      }
+    },
+    {
+      "symbol": "GROYP",
+      "holders": 2753,
+      "tiers": {
+        "lt50": 2206,
+        "t50_500": 334,
+        "t500_5k": 175,
+        "t5k_50k": 38,
+        "gt50k": 0
+      }
+    },
+    {
+      "symbol": "GRAMMING",
+      "holders": 552,
+      "tiers": {
+        "lt50": 455,
+        "t50_500": 94,
+        "t500_5k": 3,
+        "t5k_50k": 0,
+        "gt50k": 0
+      }
+    },
+    {
+      "symbol": "BUDDY",
+      "holders": 1074,
+      "tiers": {
+        "lt50": 786,
+        "t50_500": 223,
+        "t500_5k": 58,
+        "t5k_50k": 7,
+        "gt50k": 0
+      }
+    },
+    {
+      "symbol": "TELECLAW",
+      "holders": 573,
+      "tiers": {
+        "lt50": 491,
+        "t50_500": 80,
+        "t500_5k": 2,
+        "t5k_50k": 0,
+        "gt50k": 0
+      }
+    },
+    {
+      "symbol": "CHERRY",
+      "holders": 4059,
+      "tiers": {
+        "lt50": 3324,
+        "t50_500": 505,
+        "t500_5k": 202,
+        "t5k_50k": 27,
+        "gt50k": 1
+      }
+    },
+    {
+      "symbol": "XRP",
+      "holders": 8433179
+    },
+    {
+      "symbol": "HYPE",
+      "holders": 274427
+    },
+    {
+      "symbol": "AKT",
+      "holders": 1166218
+    },
+    {
+      "symbol": "ZEC",
+      "holders": 862222
+    },
+    {
+      "symbol": "ONDO",
+      "holders": 225898
+    }
+  ]
+}
