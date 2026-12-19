@@ -1,6 +1,6 @@
 {
  "symbol": "TELECLAW",
- "indexedToDate": "2026-12-18",
+ "indexedToDate": "2026-12-19",
  "source": "toncenter",
  "series": [
   {
@@ -3499,8 +3499,20 @@
    "date": "2026-12-18",
    "holders": 570,
    "tiers": {
-    "lt50": 491,
-    "t50_500": 77,
+    "lt50": 490,
+    "t50_500": 78,
+    "t500_5k": 2,
+    "t5k_50k": 0,
+    "gt50k": 0
+   },
+   "source": "ton-hist"
+  },
+  {
+   "date": "2026-12-19",
+   "holders": 570,
+   "tiers": {
+    "lt50": 489,
+    "t50_500": 79,
     "t500_5k": 2,
     "t5k_50k": 0,
     "gt50k": 0
