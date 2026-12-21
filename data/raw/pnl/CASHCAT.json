@@ -1,8 +1,8 @@
 {
  "symbol": "CASHCAT",
  "source": "ledger",
- "indexedToBlock": 142618825,
- "indexedToDate": "2026-12-19",
+ "indexedToBlock": 143459270,
+ "indexedToDate": "2026-12-20",
  "series": [
   {
    "date": "2026-06-26",
@@ -4074,6 +4074,29 @@
    },
    "realizedUsd": 22897,
    "realizedBigUsd": 16507
+  },
+  {
+   "date": "2026-12-20",
+   "holders": 82969,
+   "airdrop": 24307,
+   "buyers": 58662,
+   "inProfit": 7150,
+   "pctInProfit": 12.19,
+   "x10": 1308,
+   "x2_10": 427,
+   "x1_2": 5415,
+   "l0_50": 11016,
+   "l50": 40496,
+   "holdersOnchain": 114828,
+   "tiers": {
+    "lt50": 106945,
+    "t50_500": 4977,
+    "t500_5k": 2159,
+    "t5k_50k": 613,
+    "gt50k": 134
+   },
+   "realizedUsd": -23464,
+   "realizedBigUsd": -13798
   }
  ]
 }
