@@ -2,7 +2,7 @@
  "symbol": "FARTCOIN",
  "source": "ledger-forward",
  "ledgerStart": "2026-10-03",
- "indexedToDate": "2026-12-22",
+ "indexedToDate": "2026-12-23",
  "series": [
   {
    "date": "2024-12-10",
@@ -11344,6 +11344,22 @@
    "l0_50": 6098,
    "l50": 161,
    "realizedUsd": -162239,
+   "realizedBigUsd": 0,
+   "source": "ledger-forward"
+  },
+  {
+   "date": "2026-12-23",
+   "holders": 117998,
+   "airdrop": 110739,
+   "buyers": 7259,
+   "inProfit": 2,
+   "pctInProfit": 0.03,
+   "x10": 0,
+   "x2_10": 0,
+   "x1_2": 2,
+   "l0_50": 7096,
+   "l50": 161,
+   "realizedUsd": -158177,
    "realizedBigUsd": 0,
    "source": "ledger-forward"
   }
