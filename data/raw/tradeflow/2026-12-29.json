@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-29",
+  "results": [
+    {
+      "symbol": "CHOG",
+      "buyTx": 161,
+      "sellTx": 171,
+      "volUsd": 6228.104267691381,
+      "buyUsd": 3020.0480599698894,
+      "sellUsd": 2664.486141628949
+    },
+    {
+      "symbol": "PEPE",
+      "buyTx": 818,
+      "sellTx": 676,
+      "volUsd": 414259.1536769432
+    },
+    {
+      "symbol": "WIF",
+      "buyTx": 4990,
+      "sellTx": 4814,
+      "volUsd": 247517.34109759083
+    },
+    {
+      "symbol": "BONK",
+      "buyTx": 14705,
+      "sellTx": 15726,
+      "volUsd": 962409.281810921
+    },
+    {
+      "symbol": "BRETT",
+      "buyTx": 739,
+      "sellTx": 808,
+      "volUsd": 65925.84506181169,
+      "buyUsd": 13223.775153034812,
+      "sellUsd": 14584.866019717001
+    },
+    {
+      "symbol": "PENGU",
+      "buyTx": 13989,
+      "sellTx": 12493,
+      "volUsd": 1383997.6461897271
+    },
+    {
+      "symbol": "FARTCOIN",
+      "buyTx": 7274,
+      "sellTx": 7056,
+      "volUsd": 654864.1020732261
+    },
+    {
+      "symbol": "ANSEM",
+      "buyTx": 2726,
+      "sellTx": 2973,
+      "volUsd": 230225.6129034339
+    },
+    {
+      "symbol": "CASHCAT",
+      "buyTx": 3645,
+      "sellTx": 4105,
+      "volUsd": 1148771.610912776
+    },
+    {
+      "symbol": "ETH",
+      "buyTx": 22289,
+      "sellTx": 21297,
+      "volUsd": 172554028.3626226
+    },
+    {
+      "symbol": "SOL",
+      "buyTx": 140835,
+      "sellTx": 179632,
+      "volUsd": 94106835.86945419,
+      "buyUsd": 1665107.744667328,
+      "sellUsd": 1570644.3012681224
+    },
+    {
+      "symbol": "GRAM",
+      "buyTx": 9888,
+      "sellTx": 10502,
+      "volUsd": 3173726.2379761892
+    },
+    {
+      "symbol": "UTYA",
+      "buyTx": 2469,
+      "sellTx": 2224,
+      "volUsd": 768352.556101759
+    },
+    {
+      "symbol": "GROYP",
+      "buyTx": 832,
+      "sellTx": 750,
+      "volUsd": 66461.9040432743
+    },
+    {
+      "symbol": "GRAMMING",
+      "buyTx": 60,
+      "sellTx": 40,
+      "volUsd": 2342.0590610445,
+      "buyUsd": 1417.7548971863555,
+      "sellUsd": 911.600439044741
+    },
+    {
+      "symbol": "BUDDY",
+      "buyTx": 932,
+      "sellTx": 891,
+      "volUsd": 120978.57831554822
+    },
+    {
+      "symbol": "CHERRY",
+      "buyTx": 1408,
+      "sellTx": 932,
+      "volUsd": 442813.1864988728
+    },
+    {
+      "symbol": "ONDO",
+      "buyTx": 512,
+      "sellTx": 537,
+      "volUsd": 348311.1557248828
+    }
+  ]
+}

@@ -2,7 +2,7 @@
  "symbol": "BONK",
  "source": "ledger-forward",
  "ledgerStart": "2026-10-03",
- "indexedToDate": "2026-12-28",
+ "indexedToDate": "2026-12-29",
  "series": [
   {
    "date": "2022-12-30",
@@ -23527,6 +23527,22 @@
    "l0_50": 12660,
    "l50": 392,
    "realizedUsd": -525649,
+   "realizedBigUsd": 0,
+   "source": "ledger-forward"
+  },
+  {
+   "date": "2026-12-29",
+   "holders": 448885,
+   "airdrop": 434024,
+   "buyers": 14861,
+   "inProfit": 2067,
+   "pctInProfit": 13.91,
+   "x10": 0,
+   "x2_10": 0,
+   "x1_2": 2067,
+   "l0_50": 12406,
+   "l50": 388,
+   "realizedUsd": -523584,
    "realizedBigUsd": 0,
    "source": "ledger-forward"
   }
