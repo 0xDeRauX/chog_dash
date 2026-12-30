@@ -2,7 +2,7 @@
  "symbol": "PENGU",
  "source": "ledger-forward",
  "ledgerStart": "2026-10-03",
- "indexedToDate": "2026-12-29",
+ "indexedToDate": "2026-12-30",
  "series": [
   {
    "date": "2024-12-17",
@@ -11337,6 +11337,22 @@
    "l0_50": 14151,
    "l50": 617,
    "realizedUsd": -270137,
+   "realizedBigUsd": 0,
+   "source": "ledger-forward"
+  },
+  {
+   "date": "2026-12-30",
+   "holders": 360334,
+   "airdrop": 343877,
+   "buyers": 16457,
+   "inProfit": 1651,
+   "pctInProfit": 10.03,
+   "x10": 0,
+   "x2_10": 0,
+   "x1_2": 1651,
+   "l0_50": 14192,
+   "l50": 614,
+   "realizedUsd": -268448,
    "realizedBigUsd": 0,
    "source": "ledger-forward"
   }
