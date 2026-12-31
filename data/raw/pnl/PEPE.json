@@ -1,8 +1,8 @@
 {
  "symbol": "PEPE",
  "source": "ledger",
- "indexedToBlock": 26744083,
- "indexedToDate": "2026-12-29",
+ "indexedToBlock": 26751259,
+ "indexedToDate": "2026-12-30",
  "series": [
   {
    "date": "2023-04-14",
@@ -31097,7 +31097,7 @@
     "t5k_50k": 5624,
     "gt50k": 1003
    },
-   "realizedUsd": -337789,
+   "realizedUsd": -337790,
    "realizedBigUsd": -309837
   },
   {
@@ -31120,24 +31120,24 @@
     "t5k_50k": 5546,
     "gt50k": 989
    },
-   "realizedUsd": -212415,
+   "realizedUsd": -212434,
    "realizedBigUsd": -193404
   },
   {
    "date": "2026-12-27",
-   "holders": 454607,
+   "holders": 454608,
    "airdrop": 46976,
-   "buyers": 407631,
+   "buyers": 407632,
    "inProfit": 100379,
    "pctInProfit": 24.62,
    "x10": 5332,
    "x2_10": 41741,
    "x1_2": 53306,
-   "l0_50": 116288,
+   "l0_50": 116289,
    "l50": 190964,
-   "holdersOnchain": 583132,
+   "holdersOnchain": 583133,
    "tiers": {
-    "lt50": 454596,
+    "lt50": 454597,
     "t50_500": 91345,
     "t500_5k": 30838,
     "t5k_50k": 5384,
@@ -31148,20 +31148,20 @@
   },
   {
    "date": "2026-12-28",
-   "holders": 455395,
+   "holders": 455396,
    "airdrop": 46984,
-   "buyers": 408411,
+   "buyers": 408412,
    "inProfit": 98098,
    "pctInProfit": 24.02,
    "x10": 5289,
    "x2_10": 41556,
    "x1_2": 51253,
-   "l0_50": 116258,
+   "l0_50": 116259,
    "l50": 194055,
-   "holdersOnchain": 583992,
+   "holdersOnchain": 583993,
    "tiers": {
-    "lt50": 455940,
-    "t50_500": 91113,
+    "lt50": 455942,
+    "t50_500": 91112,
     "t500_5k": 30625,
     "t5k_50k": 5356,
     "gt50k": 958
@@ -31191,6 +31191,29 @@
    },
    "realizedUsd": -288311,
    "realizedBigUsd": -263386
+  },
+  {
+   "date": "2026-12-30",
+   "holders": 455710,
+   "airdrop": 47031,
+   "buyers": 408679,
+   "inProfit": 107242,
+   "pctInProfit": 26.24,
+   "x10": 5380,
+   "x2_10": 43095,
+   "x1_2": 58767,
+   "l0_50": 116358,
+   "l50": 185079,
+   "holdersOnchain": 584199,
+   "tiers": {
+    "lt50": 453779,
+    "t50_500": 92364,
+    "t500_5k": 31511,
+    "t5k_50k": 5558,
+    "gt50k": 987
+   },
+   "realizedUsd": -567963,
+   "realizedBigUsd": -540663
   }
  ]
 }
